@@ -22,6 +22,9 @@ A few personas, for example, could be students as they have to remember staying 
 
 ## Preliminary Scope
 
+The overall scope of this project is to create a mobile IOS app/dev build through TestFlight that supports quick additions of text, audio, image, or video input, which is then cleaned and managed by a backend AI model, which the user can then request back to review and reflect on. The LLM is expected to receive noisy data to then organize and structure with generated metadata and tags which can be edited manually by the user. 
+We will also try to implement a widget system that allows the user to submit data from their home or lock screen if they wish, rather than having to open their phone and open the app to write down a quick thought.
+
 ## Requirements
 
 ## Assumptions and Constraints
